@@ -471,15 +471,21 @@ button:focus-visible {
   background: var(--parchment);
 }
 
-.metaphor > div {
+.metaphor {
   display: grid;
   grid-template-columns: 9rem 1fr;
-  gap: 4px 20px;
-  padding: 14px 0;
+  column-gap: 20px;
 }
 
-.metaphor > div + div {
+.metaphor dt,
+.metaphor dd {
+  padding: 14px 0;
   border-top: 2px solid rgba(17, 17, 17, 0.1);
+}
+
+.metaphor dt:first-of-type,
+.metaphor dt:first-of-type + dd {
+  border-top: 0;
 }
 
 .metaphor dt {
@@ -495,8 +501,17 @@ button:focus-visible {
 }
 
 @media (max-width: 480px) {
-  .metaphor > div {
+  .metaphor {
     grid-template-columns: 1fr;
+  }
+
+  .metaphor dt {
+    padding-bottom: 4px;
+  }
+
+  .metaphor dd {
+    padding-top: 0;
+    border-top: 0;
   }
 }
 

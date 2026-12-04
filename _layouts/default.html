@@ -3,7 +3,7 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Techne - New College of Florida</title>
+	<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} - {{ site.title }}{% endif %} - New College of Florida</title>
 	<meta name="theme-color" content="#041E42">
 
 	<!-- Roboto: body text -->
@@ -24,13 +24,15 @@
 				<a class="site-header__logo" href="https://www.ncf.edu/">
 					<img src="assets/img/ncf-logo-oxford.svg" alt="New College of Florida">
 				</a>
-				<a class="site-header__title" href="./">Techne</a>
+				<a class="site-header__title" href="./">{{ site.title }}</a>
 			</div>
 			<nav class="site-nav" aria-label="Site">
 				<ul>
-					<li><a href="./" aria-current="page">Overview</a></li>
-					<li><a href="projects.html">Final Projects</a></li>
-					<li><a href="demo-day.html">Demo Day</a></li>
+{%- for item in site.nav %}
+{%- assign href = item.url | remove_first: "/" %}
+{%- if href == "" %}{% assign href = "./" %}{% endif %}
+					<li><a href="{{ href }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+{%- endfor %}
 				</ul>
 			</nav>
 		</div>
@@ -48,71 +50,33 @@
 					<nav class="breadcrumbs" aria-label="Breadcrumbs">
 						<ol>
 							<li><a href="https://www.ncf.edu/">New College of Florida</a></li>
-							<li aria-current="page">Techne</li>
+{%- if page.url == "/" %}
+							<li aria-current="page">{{ site.title }}</li>
+{%- else %}
+							<li><a href="./">{{ site.title }}</a></li>
+							<li aria-current="page">{{ page.title }}</li>
+{%- endif %}
 						</ol>
 					</nav>
-					<h1>Techne</h1>
+					<h1>{{ page.title }}</h1>
 				</div>
 			</div>
 		</div>
 
 		<div class="page-content">
 			<div class="prose">
-				<p class="motto">No course does more to increase your odds of getting the future you want.</p>
-
-				<h2>Overview</h2>
-				<p>Every organization needs people who can work with data, who can clean, organize, and visualize the information which matters. Techne is an introduction to data science and AI at New College of Florida, and one of the two pillars, with Logos, of the <a href="https://www.ncf.edu/why-new/core-curriculum/">Core Curriculum</a>. It covers the skills most likely to help you land an internship, and it makes extensive use of generative AI because AI is a critical tool in the modern workplace.</p>
-				<p>Techne is designed for absolute beginners. There are no prerequisites, and neither programming nor statistics experience is required. All the computing happens in the cloud, so any computer that can reach the internet will do.</p>
-
-				<figure class="photo">
-					<img src="assets/img/demo-day-room.jpg" width="1600" height="1066" alt="Students seated along curved desks in a lecture hall, talking with each other over open laptops.">
-					<figcaption>Techne Demo Day</figcaption>
-				</figure>
-
-				<h2>Odysseus and the Sirens</h2>
-				<p>The central metaphor of Techne is Odysseus and the Sirens. Odysseus wanted to get home to Ithaca, and he knew the Sirens' song would pull him off course. So he had himself tied to the mast, and he sailed past.</p>
-				<dl class="metaphor">
-					<div>
-						<dt>Odysseus</dt>
-						<dd>You.</dd>
-					</div>
-					<div>
-						<dt>Ithaca</dt>
-						<dd>The future you want.</dd>
-					</div>
-					<div>
-						<dt>The Sirens</dt>
-						<dd>The many distractions of the modern world.</dd>
-					</div>
-					<div>
-						<dt>The rope</dt>
-						<dd>Techne.</dd>
-					</div>
-				</dl>
-
-				<h2>How We Work</h2>
-				<ul class="slogans">
-					<li>You learn soccer with the ball at your feet. You learn data science with your hands on the keyboard.</li>
-					<li>Use AI for everything.</li>
-					<li>We work in public.</li>
-					<li>The goal: raise your odds of getting a paid internship, in a field which interests you, from 25% to 75%.</li>
-				</ul>
-
-				<figure class="photo">
-					<img src="assets/img/demo-day-pair.jpg" width="1600" height="1066" loading="lazy" alt="Two students looking at a project together on one laptop.">
-					<figcaption>Students present their final projects to each other at Demo Day.</figcaption>
-				</figure>
+{{ content }}
 			</div>
-
+{% if page.explore %}
 			<section class="quick-links" aria-labelledby="continue-exploring">
 				<h2 id="continue-exploring">Continue Exploring</h2>
 				<ul>
-					<li><a href="projects.html">Final Projects</a></li>
-					<li><a href="demo-day.html">Demo Day</a></li>
-					<li><a href="https://www.ncf.edu/why-new/core-curriculum/">Core Curriculum</a></li>
-					<li><a href="https://techne.davidkane.info/">Course Site</a></li>
+{%- for link in page.explore %}
+					<li><a href="{{ link.href }}">{{ link.title }}</a></li>
+{%- endfor %}
 				</ul>
 			</section>
+{% endif %}
 		</div>
 	</main>
 
