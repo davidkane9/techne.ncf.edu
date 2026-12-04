@@ -522,6 +522,10 @@ button:focus-visible {
   color: #555;
 }
 
+.prose ul.projects li {
+  overflow-wrap: anywhere;
+}
+
 /* ---------- Quick links panel ---------- */
 
 .quick-links {
