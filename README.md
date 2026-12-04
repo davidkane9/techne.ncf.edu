@@ -9,8 +9,10 @@ Edit the Markdown file for the page:
 | Page | File |
 |---|---|
 | Overview | `index.md` |
+| Philosophy | `philosophy.md` |
 | Final Projects | `projects.md` |
 | Demo Day | `demo-day.md` |
+| Faculty | `faculty.md` |
 
 The block between the `---` lines at the top of each file sets the page title and the "Continue Exploring" links. Everything below it is the page text.
 

@@ -515,6 +515,22 @@ button:focus-visible {
   }
 }
 
+.prose blockquote {
+  margin: 0 0 1.25em;
+  padding: 4px 0 4px 20px;
+  border-left: 6px solid var(--vegas-gold);
+  font-style: italic;
+}
+
+.prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.prose blockquote em {
+  font-style: normal;
+  font-weight: 700;
+}
+
 .prose ul.slogans li {
   font-weight: 500;
 }

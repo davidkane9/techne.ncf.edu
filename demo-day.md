@@ -1,8 +1,12 @@
 ---
 title: Demo Day
 explore:
+  - title: Philosophy
+    href: philosophy.html
   - title: Final Projects
     href: projects.html
+  - title: Faculty
+    href: faculty.html
   - title: Techne Overview
     href: ./
 ---
@@ -22,15 +26,15 @@ Students present in pairs. Each pair begins in a spot in the classroom, as indic
 
 Every student is in either Group A or Group B, and each room holds one of each.
 
-When I give the word, the Group A student presents for about four minutes while the Group B student and the guests ask questions. Then I announce "New Presenter!"
+When we give the word, the Group A student presents for about four minutes while the Group B student and the guests ask questions. Then we announce "New Presenter!"
 
-Group B then presents while Group A listens and asks questions. Same four minutes, and then I announce "Switch Rooms." The pair has been together about ten minutes.
+Group B then presents while Group A listens and asks questions. Same four minutes, and then we announce "Switch Rooms." The pair has been together about ten minutes.
 
 That instruction often arrives in the middle of a good discussion. Sadly, we need to keep things moving.
 
 Group A stays put. Group B moves one room up — from room 16 to room 17, for example. The Group B student in the highest room wraps around to room 1. Then it all happens again with a new partner, neither of whom has heard the other present.
 
-After about fifty minutes and four room changes, everyone comes back together. I say a few words. We are done.
+After about fifty minutes and four room changes, everyone comes back together. We say a few words. We are done.
 
 {% include photo.html file="demo-day-presenting.jpg" alt="A student gestures with both hands while explaining his project to classmates seated beside him." %}
 

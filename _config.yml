@@ -6,10 +6,14 @@ markdown: kramdown
 nav:
   - title: Overview
     url: /
+  - title: Philosophy
+    url: /philosophy.html
   - title: Final Projects
     url: /projects.html
   - title: Demo Day
     url: /demo-day.html
+  - title: Faculty
+    url: /faculty.html
 
 exclude:
   - README.md

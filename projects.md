@@ -1,25 +1,29 @@
 ---
 title: Final Projects
 explore:
+  - title: Philosophy
+    href: philosophy.html
   - title: Demo Day
     href: demo-day.html
+  - title: Faculty
+    href: faculty.html
   - title: Techne Overview
     href: ./
 ---
 
 Want to make something like that? Take the course!
 
-Projects from earlier terms are in the [full archive](https://techne.davidkane.info/projects.html).
-
 {% include photo.html file="sirens-mosaic.jpg" width=1600 height=872 alt="Roman mosaic of Odysseus standing tied to the mast of his ship, with three Sirens on the rocks to the right." caption="<em>Ulysses and the Sirens</em>, Roman mosaic from Dougga, Tunisia. Bardo National Museum, Tunis." %}
 
 ## December 2026
 {: #december-2026}
 
-- Gina Cepeda: [What Makes a Perfect Beach Day?](https://ginacepeda808.github.io/milestone-7/)
-- Trin Harden: [Sports Media Coverage](https://Trinnn28.github.io/Sports-Media/)
+- Zheyre Tolliver: [Fear & Laughter: Action and Comedy Films](https://Zheyre.github.io/fear-and-laughter/)
+- Grady Woodard: [NFL Player Injuries, Turf Biomechanics & U.S. Census Analysis (2000–2026)](https://GWoodard28.github.io/NFL-Injuries/)
 - Izzy Chandler: [Shark and Red Tide Relationship](https://izzychandler8-bit.github.io/shark/)
 - James Allen: [MLB Statcast Ballpark Explorer](https://jamesallen-dev.github.io/Home-Run-Data/)
+- Gina Cepeda: [What Makes a Perfect Beach Day?](https://ginacepeda808.github.io/milestone-7/)
+- Trin Harden: [Sports Media Coverage](https://Trinnn28.github.io/Sports-Media/)
 - Ricardo Corvil: [Why LeBron James Is the Greatest of All Time](https://freshraw1234-star.github.io/Lebron/)
 - Ethan Katz: [Analyzing MLB Swing Outcomes with Statcast Pitch-by-Pitch Data](https://ekatz30-debug.github.io/mlb-swing-outcomes/)
 - Madison Goin: [The Thinking Generation](https://madisongoin1.github.io/New-generation-of-thinking/)
@@ -30,7 +34,6 @@ Projects from earlier terms are in the [full archive](https://techne.davidkane.i
 - Ethan Brattli: [South Florida Insurance Market Analysis](https://mintylettuce.github.io/final/)
 - Avalee Lenard: [Atlantic Turtle Migration: Ocean Exploration](https://avalee-lenard.github.io/atlantic-turtle-migration/)
 - Ashlan Guengerich: [Inside NCAA Division I Softball Hitting (2021–2022)](https://ashguen22.github.io/ncaa-softball-hitting/)
-- Grady Woodard: [NFL Player Injuries, Turf Biomechanics & U.S. Census Analysis (2000–2026)](https://GWoodard28.github.io/NFL-Injuries/)
 - Murphy Graham: [Every Left-Handed Fastball in 2025](https://mgraham34.github.io/final/)
 - Eliza Larramendi-Cruz: [High School 5K Times: Freshman vs. Senior Year](https://ElizaLarramendi.github.io/Runners/)
 - Genesis Escorcia: [Weight Cutting and Olympic Wrestling](https://GenesisE27.github.io/wrestling-weight/)
@@ -42,19 +45,18 @@ Projects from earlier terms are in the [full archive](https://techne.davidkane.i
 - Angel Frias Arias: [MLS Evolution and Messi Impact](https://boloboloaf-hub.github.io/mls-messi-growth/)
 - Hugo Lopes: [Goal Contributions Across Europe’s Top Five Football Leagues (2021–2022)](https://Hugolopes-creator.github.io/european-football-stats/)
 - Alaina Kilman: [Pet Adoptions](https://alainak42.github.io/adoptions/)
-- Zheyre Tolliver: [Fear & Laughter: Action and Comedy Films](https://Zheyre.github.io/fear-and-laughter/)
 - Mireille Gomez: [The Story Behind My Top 5: Spotify Top 5 Analysis](https://mireillegmz24-glitch.github.io/spotify-final/)
 - Greta Tillery: [The Evolution of South Park](https://gtillery19.github.io/South-Park-Dialogue/)
 - Marley John: [Vertical Jump Height & Power Adaptations (Plyometric Project)](https://marleypjohn-beep.github.io/Plyometric-project/)
 - Kaitlin Powell: [Olympic Beach Volleyball: Road to Gold](https://kaitlinpowell17.github.io/olympic-beach-volleyball/)
 - Mayah Torres: [Car Explorer – What Makes a Car Worth Its Price?](https://mt-0708.github.io/Car-Explorer/)
 - Kiara Hill: [The Mind–Immunity Connection](https://iigrannyoof-ctrl.github.io/emotions-and-immunity/)
-- Gabby Buccellato: [Whale Shark Tracking Explorer](https://Gabbybee5.github.io/whale-shark-trackings/)
-- Caden Honsberger: [Elevation and Baseball](https://cadenhons13.github.io/baseball-elevation/)
-- Solenia Suarez: [D1 Softball Batting](https://solenia-21.github.io/D1-softball-batting/)
 - Melissa Gonzalez-Ortiz: [Flight Patterns, Made Easier to Explore](https://melissagonzalezortiz.github.io/How/)
 - Isabella Thaxton: [Global Coral Reef & Bleaching Analysis](https://thaxtonisabella-max.github.io/global-bleaching/)
 - Carly Jones: [Florida & Sarasota Bay Bottlenose Dolphins](https://carlymail1018.github.io/dolphins/)
+- Gabby Buccellato: [Whale Shark Tracking Explorer](https://Gabbybee5.github.io/whale-shark-trackings/)
+- Caden Honsberger: [Elevation and Baseball](https://cadenhons13.github.io/baseball-elevation/)
+- Solenia Suarez: [D1 Softball Batting](https://solenia-21.github.io/D1-softball-batting/)
 {: .projects}
 
 ## October 2026
@@ -63,6 +65,7 @@ Projects from earlier terms are in the [full archive](https://techne.davidkane.i
 - Dana Prem: [Where the otters go](https://danaprem19.github.io/sea-otters/)
 - Alyssa Hillman: [NCAA D-I Softball Insights](https://alyssa08nh.github.io/softball-stat-explorer/)
 - Nikita Liohki: [Vehicle Power & Evolution Analysis](https://nikiwalkor83.github.io/car-character/)
+- Omar Khatter: [Olympic Bodies](https://okhatter28.github.io/olympic-bodies/)
 - Sydney Martin: [NAIA Women's Wrestling Championships](https://syd-martin.github.io/naia-women-wrestling/)
 - Brianna Eubank: [US Housing Prices](https://brianna22222.github.io/Canadian-housing-price-index/)
 - Celise Cupit: [Mind For Music](https://cecupit4.github.io/mind-over-music/)
@@ -83,9 +86,7 @@ Projects from earlier terms are in the [full archive](https://techne.davidkane.i
 - Kara Reed: [Clinical Trial Termination Risk](https://kreed30-ops.github.io/clinical-trials/)
 - Thatiyana Holiday: [Video Game Duration](https://dndt1.github.io/Video/)
 - Javier Mercado: [Elements of a Home Run](https://jmercado30.github.io/home-run-elements/)
-- Omar Khatter: [Olympic Bodies](https://okhatter28.github.io/olympic-bodies/)
 - Kane Judson: [Golden Retrievers](https://kj-hub-creator.github.io/Goldens/)
-- Brady Steffen: [PGA Tour Putting Performance](https://bsteffen11.github.io/PGA-putting/)
 - Molly Burke: [Presidential Approval Ratings](https://molly24ncf.github.io/presidential-approval-ratings/)
 - Nicholas Tison: [Cardiovascular Disease](https://nicholastison583.github.io/CVD-Predictors-/)
 - Nicolas Aranzazu: [Snake Atlas](https://naranzazu2.github.io/snakes-report/)
@@ -97,4 +98,5 @@ Projects from earlier terms are in the [full archive](https://techne.davidkane.i
 - Michael Maynes: [Physical Profiles](https://michaelmaynes5.github.io/physical-profiles/)
 - Braden Myers: [Pitch Preference by Nationality](https://bradenmyers29.github.io/pitch-selection/)
 - Bradley Bloxsom: [Tampa Bay Weather](https://jbradley28-design02.github.io/tampa-bay-weather/)
+- Brady Steffen: [PGA Tour Putting Performance](https://bsteffen11.github.io/PGA-putting/)
 {: .projects}
