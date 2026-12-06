@@ -13,7 +13,7 @@ explore:
     href: ./
 ---
 
-Want to make something like that? Take the course!
+Every student in Techne completes an independent solo project and presents it to the NCF community during [Demo Day](demo-day.html).
 
 {% include photo.html file="sirens-mosaic.jpg" width=1600 height=872 alt="Roman mosaic of Odysseus standing tied to the mast of his ship, with three Sirens on the rocks to the right." caption="<em>Ulysses and the Sirens</em>, Roman mosaic from Dougga, Tunisia. Bardo National Museum, Tunis." %}
 

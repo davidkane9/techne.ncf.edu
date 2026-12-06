@@ -49,7 +49,7 @@ The central metaphor of Techne is Odysseus and the Sirens. After a decade of the
 <details markdown="1">
 <summary>Which Techne section should I choose?</summary>
 
-Text to come.
+All students are required to take one of our two Techne courses: STA 2023 or STA 2460. 
 
 </details>
 
