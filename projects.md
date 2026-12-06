@@ -3,6 +3,8 @@ title: Final Projects
 explore:
   - title: Philosophy
     href: philosophy.html
+  - title: Internships
+    href: internships.html
   - title: Demo Day
     href: demo-day.html
   - title: Faculty

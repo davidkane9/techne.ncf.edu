@@ -3,6 +3,8 @@ title: Techne
 explore:
   - title: Philosophy
     href: philosophy.html
+  - title: Internships
+    href: internships.html
   - title: Final Projects
     href: projects.html
   - title: Demo Day
@@ -34,11 +36,21 @@ The central metaphor of Techne is Odysseus and the Sirens. After a decade of the
 
 {% include photo.html file="sirens-vase.jpg" width=1600 height=1120 alt="Greek red-figure vase showing Odysseus bound to the mast of his ship as Sirens, drawn as birds with women's heads, fly overhead." caption="The Siren Vase, about 480–470 BC. British Museum." %}
 
-## How We Work
+<details markdown="1">
+<summary>How We Work</summary>
 
 - You learn soccer with the ball at your feet. You learn data science with your hands on the keyboard.
 - Use AI for everything.
 - We work in public.
 {: .slogans}
+
+</details>
+
+<details markdown="1">
+<summary>Which Techne section should I choose?</summary>
+
+Text to come.
+
+</details>
 
 {% include photo.html file="demo-day-pair.jpg" alt="Two students looking at a project together on one laptop." %}

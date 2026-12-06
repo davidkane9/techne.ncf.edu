@@ -10,6 +10,7 @@ Edit the Markdown file for the page:
 |---|---|
 | Overview | `index.md` |
 | Philosophy | `philosophy.md` |
+| Internships | `internships.md` |
 | Final Projects | `projects.md` |
 | Demo Day | `demo-day.md` |
 | Faculty | `faculty.md` |
@@ -23,6 +24,15 @@ A photo is one line:
     {% include photo.html file="demo-day-room.jpg" alt="Description for screen readers" caption="Optional caption" %}
 
 Image files live in `assets/img/`. Photos are assumed to be 1600 by 1066; for any other size add `width=` and `height=`.
+
+An expandable section (a one-line title with a plus sign that opens the text) looks like this. Keep the blank lines:
+
+    <details markdown="1">
+    <summary>Title shown on the line</summary>
+
+    Text shown when the line is clicked.
+
+    </details>
 
 ## Everything else
 

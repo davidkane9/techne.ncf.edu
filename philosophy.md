@@ -1,6 +1,8 @@
 ---
 title: Philosophy
 explore:
+  - title: Internships
+    href: internships.html
   - title: Final Projects
     href: projects.html
   - title: Demo Day

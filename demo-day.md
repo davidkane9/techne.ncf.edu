@@ -3,6 +3,8 @@ title: Demo Day
 explore:
   - title: Philosophy
     href: philosophy.html
+  - title: Internships
+    href: internships.html
   - title: Final Projects
     href: projects.html
   - title: Faculty
@@ -20,7 +22,8 @@ There are two of them, and every student presents at both. The **in-person** day
 
 {% include photo.html file="demo-day-guests.jpg" alt="A student explains his project on a laptop to two guests who lean in to look at the screen." %}
 
-## Schedule
+<details markdown="1">
+<summary>Schedule</summary>
 
 Students present in pairs. Each pair begins in a spot in the classroom, as indicated by numbered cards placed on the tables. We call each spot a "room."
 
@@ -36,18 +39,24 @@ Group A stays put. Group B moves one room up — from room 16 to room 17, for ex
 
 After about fifty minutes and four room changes, everyone comes back together. We say a few words. We are done.
 
-{% include photo.html file="demo-day-presenting.jpg" alt="A student gestures with both hands while explaining his project to classmates seated beside him." %}
+</details>
 
-## Advice for guests
+<details markdown="1">
+<summary>Advice for guests</summary>
 
 Guests may leave early, once they have seen their student present a time or two. Many parents and grandparents like to watch more than once, and that is encouraged. Guests are also very welcome to visit other students' rooms, moving whenever they like.
 
 Most importantly: ASK LOTS OF QUESTIONS!
 
-## Advice for students
+</details>
+
+<details markdown="1">
+<summary>Advice for students</summary>
 
 The only thing a student needs is a laptop with Chrome open to their project's webpage. We don't use PowerPoint or other nonsense.
 
 Demo Day is a joyful occasion. A presenter's nervousness is natural and unwarranted. Everyone in the room wants them to succeed.
 
-{% include photo.html file="demo-day-laptop.jpg" alt="Seen over a student's shoulder, a laptop shows a project webpage with a chart." %}
+</details>
+
+{% include photo.html file="demo-day-presenting.jpg" alt="A student gestures with both hands while explaining his project to classmates seated beside him." %}
